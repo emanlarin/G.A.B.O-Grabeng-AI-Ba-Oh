@@ -1,0 +1,17 @@
+# SECRETS - never upload these
+.env
+credentials.json
+token.json
+*.key
+
+# Python / environment
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# Build output and backups
+build/
+dist/
+*.spec
+*.bak
