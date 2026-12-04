@@ -1,6 +1,6 @@
-# Dot - your personal assistant on the desktop
+# GABO: Grabeng AI Ba Oh - your personal assistant on the desktop
 
-A small floating dot on your screen. Click it (or press **Ctrl+Alt+D**) and chat with an
+A small floating gabo on your screen. Click it (or press **Ctrl+Alt+D**) and chat with an
 assistant that can see your Google Calendar and Gmail.
 
 **What it can do**
